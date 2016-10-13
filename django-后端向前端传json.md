@@ -5,3 +5,6 @@ return render(request,'form_basic.html',{'domain':json.dumps(domain,ensure_ascii
   a) 前端js代码中接收：var domainList = {{ domain | safe }}; #domainList是son对象
           var domainList = ‘{{ domain | safe }}’；#domainList是字符串，并且用$.parseJSON(domainList）也无法转换成json对象
   b)前端HTML中接收：{{ domain }}
+
+3.json对象转换成string ：var ds = $.stringifyJSON(domainList); 
+4.string转成son对象：var domainJSON = $.parseJSON(domainList);
